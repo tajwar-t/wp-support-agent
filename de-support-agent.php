@@ -1,6 +1,6 @@
 <?php
 /**
- * Plugin Name: DE Support Agent
+ * Plugin Name: WP Support Agent
  * Plugin URI:  https://daneshexchange.com
  * Description: AI-powered customer support chatbot with floating button, FAQ, product showcase, and full admin management.
  * Version:     1.0.0
